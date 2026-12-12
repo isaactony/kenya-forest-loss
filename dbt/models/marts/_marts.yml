@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: mart_county_forest
+    description: One row per county, KNBS accounts next to satellite loss.
+    data_tests:
+      - dbt_utils_free_row_count:
+          arguments:
+            expected: 47
+    columns:
+      - name: county_code
+        data_tests: [unique, not_null]
+      - name: knbs_area_2024_ha
+        data_tests: [not_null]
+      - name: loss_2020_2024_ha_15
+        data_tests: [not_null]
+      - name: agreement
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['KNBS records none, satellites see loss', 'KNBS at least twice the satellite loss',
+                         'Satellite loss at least twice KNBS', 'Within a factor of two']
+  - name: mart_loss_yearly
+    data_tests:
+      - dbt_utils_free_row_count:
+          arguments:
+            expected: 2256   # 47 counties x 2 thresholds x 24 years
+  - name: mart_national_yearly
+    columns:
+      - name: year
+        data_tests: [unique, not_null]
+  - name: mart_knbs_checks
+    columns:
+      - name: passed
+        data_tests: [not_null]
+  - name: mart_knbs_repeated_values
+    columns:
+      - name: hectares
+        data_tests: [unique]
+
+  - name: stg_gfw__county_loss
+    columns:
+      - name: county_code
+        description: Every GFW county name must match one of the 47 counties.
+        data_tests: [not_null]

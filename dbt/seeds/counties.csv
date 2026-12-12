@@ -1,0 +1,48 @@
+county_code,county_name,pcode
+1,Mombasa,KEN.001
+2,Kwale,KEN.002
+3,Kilifi,KEN.003
+4,Tana River,KEN.004
+5,Lamu,KEN.005
+6,Taita Taveta,KEN.006
+7,Garissa,KEN.007
+8,Wajir,KEN.008
+9,Mandera,KEN.009
+10,Marsabit,KEN.010
+11,Isiolo,KEN.011
+12,Meru,KEN.012
+13,Tharaka-Nithi,KEN.013
+14,Embu,KEN.014
+15,Kitui,KEN.015
+16,Machakos,KEN.016
+17,Makueni,KEN.017
+18,Nyandarua,KEN.018
+19,Nyeri,KEN.019
+20,Kirinyaga,KEN.020
+21,Murang'a,KEN.021
+22,Kiambu,KEN.022
+23,Turkana,KEN.023
+24,West Pokot,KEN.024
+25,Samburu,KEN.025
+26,Trans Nzoia,KEN.026
+27,Uasin Gishu,KEN.027
+28,Elgeyo-Marakwet,KEN.028
+29,Nandi,KEN.029
+30,Baringo,KEN.030
+31,Laikipia,KEN.031
+32,Nakuru,KEN.032
+33,Narok,KEN.033
+34,Kajiado,KEN.034
+35,Kericho,KEN.035
+36,Bomet,KEN.036
+37,Kakamega,KEN.037
+38,Vihiga,KEN.038
+39,Bungoma,KEN.039
+40,Busia,KEN.040
+41,Siaya,KEN.041
+42,Kisumu,KEN.042
+43,Homa Bay,KEN.043
+44,Migori,KEN.044
+45,Kisii,KEN.045
+46,Nyamira,KEN.046
+47,Nairobi,KEN.047

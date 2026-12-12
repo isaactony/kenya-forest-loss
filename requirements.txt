@@ -1,0 +1,15 @@
+dbt-core>=1.12,<1.13
+dbt-postgres>=1.10,<1.12
+psycopg[binary]>=3.2
+python-dotenv
+pyyaml
+openpyxl
+rasterio
+geopandas
+pyogrio
+shapely
+matplotlib
+requests
+jinja2
+websocket-client
+scipy

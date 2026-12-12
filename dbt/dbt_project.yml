@@ -1,0 +1,38 @@
+name: forest_loss
+version: "1.0.0"
+profile: forest_loss
+config-version: 2
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+vars:
+  # The KNBS accounts run from 2019 to 2024. Satellite loss in calendar years 2020 to 2024 covers the
+  # same five annual steps (2019-20 to 2023-24).
+  accounts_first_year: 2019
+  accounts_last_year: 2024
+  # Kenya's forest definition uses 15% canopy cover. Global Forest Watch's default is 30%.
+  kenya_canopy_pct: 15
+  gfw_canopy_pct: 30
+
+models:
+  forest_loss:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: table
+      +schema: intermediate
+    marts:
+      +materialized: table
+      +schema: marts
+      +grants:
+        select: ["metabase_reader"]
+
+seeds:
+  forest_loss:
+    +schema: reference
+    counties:
+      +column_types: {county_code: integer}

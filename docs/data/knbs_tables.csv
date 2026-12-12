@@ -1,0 +1,551 @@
+table_no,page,line,label,label_context,position,printed_value,value,is_percent,county_code
+4,39,1636,Dense Forest,Forest Canopy Density,1,"2,221,867",2221867,f,
+4,39,1636,Dense Forest,Forest Canopy Density,2,"2,255,999",2255999,f,
+4,39,1636,Dense Forest,Forest Canopy Density,3,"2,269,186",2269186,f,
+4,39,1636,Dense Forest,Forest Canopy Density,4,"2,269,380",2269380,f,
+4,39,1636,Dense Forest,Forest Canopy Density,5,"2,275,392",2275392,f,
+4,39,1636,Dense Forest,Forest Canopy Density,6,"2,289,231",2289231,f,
+4,39,1637,Moderate Forest,Forest Canopy Density,1,"811,233",811233,f,
+4,39,1637,Moderate Forest,Forest Canopy Density,2,"813,928",813928,f,
+4,39,1637,Moderate Forest,Forest Canopy Density,3,"823,810",823810,f,
+4,39,1637,Moderate Forest,Forest Canopy Density,4,"859,296",859296,f,
+4,39,1637,Moderate Forest,Forest Canopy Density,5,"894,333",894333,f,
+4,39,1637,Moderate Forest,Forest Canopy Density,6,"890,128",890128,f,
+4,39,1638,Open Forest,Forest Canopy Density,1,"434,383",434383,f,
+4,39,1638,Open Forest,Forest Canopy Density,2,"425,896",425896,f,
+4,39,1638,Open Forest,Forest Canopy Density,3,"423,859",423859,f,
+4,39,1638,Open Forest,Forest Canopy Density,4,"421,652",421652,f,
+4,39,1638,Open Forest,Forest Canopy Density,5,"409,940",409940,f,
+4,39,1638,Open Forest,Forest Canopy Density,6,"412,127",412127,f,
+4,39,1639,Total Forest,Forest Canopy Density,1,"3,467,483",3467483,f,
+4,39,1639,Total Forest,Forest Canopy Density,2,"3,495,823",3495823,f,
+4,39,1639,Total Forest,Forest Canopy Density,3,"3,516,855",3516855,f,
+4,39,1639,Total Forest,Forest Canopy Density,4,"3,550,328",3550328,f,
+4,39,1639,Total Forest,Forest Canopy Density,5,"3,579,664",3579664,f,
+4,39,1639,Total Forest,Forest Canopy Density,6,"3,591,486",3591486,f,
+4,39,1641,% Forest Cover,Area [Ha],1,5.86%,5.86,t,
+4,39,1641,% Forest Cover,Area [Ha],2,5.90%,5.90,t,
+4,39,1641,% Forest Cover,Area [Ha],3,5.94%,5.94,t,
+4,39,1641,% Forest Cover,Area [Ha],4,6.00%,6.00,t,
+4,39,1641,% Forest Cover,Area [Ha],5,6.05%,6.05,t,
+4,39,1641,% Forest Cover,Area [Ha],6,6.07%,6.07,t,
+5,39,1659,Coastal Forest,Strata,1,538,538,f,
+5,39,1659,Coastal Forest,Strata,2,537,537,f,
+5,39,1659,Coastal Forest,Strata,3,536,536,f,
+5,39,1659,Coastal Forest,Strata,4,538,538,f,
+5,39,1659,Coastal Forest,Strata,5,542,542,f,
+5,39,1659,Coastal Forest,Strata,6,539,539,f,
+5,39,1660,Dryland Forest,Strata,1,"1,112",1112,f,
+5,39,1660,Dryland Forest,Strata,2,"1,081",1081,f,
+5,39,1660,Dryland Forest,Strata,3,"1,093",1093,f,
+5,39,1660,Dryland Forest,Strata,4,"1,108",1108,f,
+5,39,1660,Dryland Forest,Strata,5,"1,119",1119,f,
+5,39,1660,Dryland Forest,Strata,6,"1,130",1130,f,
+5,39,1661,Mangrove,Strata,1,67,67,f,
+5,39,1661,Mangrove,Strata,2,67,67,f,
+5,39,1661,Mangrove,Strata,3,66,66,f,
+5,39,1661,Mangrove,Strata,4,67,67,f,
+5,39,1661,Mangrove,Strata,5,67,67,f,
+5,39,1661,Mangrove,Strata,6,67,67,f,
+5,39,1662,Montane Forest,Strata,1,"1,615",1615,f,
+5,39,1662,Montane Forest,Strata,2,"1,625",1625,f,
+5,39,1662,Montane Forest,Strata,3,"1,633",1633,f,
+5,39,1662,Montane Forest,Strata,4,"1,644",1644,f,
+5,39,1662,Montane Forest,Strata,5,"1,657",1657,f,
+5,39,1662,Montane Forest,Strata,6,"1,659",1659,f,
+5,39,1663,Plantation Forest,Strata,1,133,133,f,
+5,39,1663,Plantation Forest,Strata,2,136,136,f,
+5,39,1663,Plantation Forest,Strata,3,138,138,f,
+5,39,1663,Plantation Forest,Strata,4,143,143,f,
+5,39,1663,Plantation Forest,Strata,5,144,144,f,
+5,39,1663,Plantation Forest,Strata,6,147,147,f,
+5,39,1664,Western Rain Forest,Strata,1,51,51,f,
+5,39,1664,Western Rain Forest,Strata,2,50,50,f,
+5,39,1664,Western Rain Forest,Strata,3,49,49,f,
+5,39,1664,Western Rain Forest,Strata,4,50,50,f,
+5,39,1664,Western Rain Forest,Strata,5,51,51,f,
+5,39,1664,Western Rain Forest,Strata,6,51,51,f,
+5,39,1665,Grand Total,Strata,1,"3,467",3467,f,
+5,39,1665,Grand Total,Strata,2,"3,496",3496,f,
+5,39,1665,Grand Total,Strata,3,"3,517",3517,f,
+5,39,1665,Grand Total,Strata,4,"3,550",3550,f,
+5,39,1665,Grand Total,Strata,5,"3,580",3580,f,
+5,39,1665,Grand Total,Strata,6,"3,591",3591,f,
+6,42,1723,Baringo,County Size,1,"118,921",118921,f,30
+6,42,1723,Baringo,County Size,2,7,7,f,30
+6,42,1723,Baringo,County Size,3,10.83%,10.83,t,30
+6,42,1723,Baringo,County Size,4,24,24,f,30
+6,42,1724,Bomet,County Size,1,"73,744",73744,f,36
+6,42,1724,Bomet,County Size,2,17,17,f,36
+6,42,1724,Bomet,County Size,3,29.41%,29.41,t,36
+6,42,1724,Bomet,County Size,4,5,5,f,36
+6,42,1725,Bungoma,County Size,1,"48,011",48011,f,39
+6,42,1725,Bungoma,County Size,2,24,24,f,39
+6,42,1725,Bungoma,County Size,3,15.88%,15.88,t,39
+6,42,1725,Bungoma,County Size,4,18,18,f,39
+6,42,1726,Busia,County Size,1,"11,291",11291,f,40
+6,42,1726,Busia,County Size,2,41,41,f,40
+6,42,1726,Busia,County Size,3,6.64%,6.64,t,40
+6,42,1726,Busia,County Size,4,31,31,f,40
+6,42,1727,Elgeyo/Marakwet,County Size,1,"95,101",95101,f,28
+6,42,1727,Elgeyo/Marakwet,County Size,2,10,10,f,28
+6,42,1727,Elgeyo/Marakwet,County Size,3,31.37%,31.37,t,28
+6,42,1727,Elgeyo/Marakwet,County Size,4,3,3,f,28
+6,42,1728,Embu,County Size,1,"45,558",45558,f,14
+6,42,1728,Embu,County Size,2,27,27,f,14
+6,42,1728,Embu,County Size,3,16.15%,16.15,t,14
+6,42,1728,Embu,County Size,4,17,17,f,14
+6,42,1729,Garissa,County Size,1,"307,668",307668,f,7
+6,42,1729,Garissa,County Size,2,2,2,f,7
+6,42,1729,Garissa,County Size,3,6.87%,6.87,t,7
+6,42,1729,Garissa,County Size,4,30,30,f,7
+6,42,1730,Homa Bay,County Size,1,"11,863",11863,f,43
+6,42,1730,Homa Bay,County Size,2,40,40,f,43
+6,42,1730,Homa Bay,County Size,3,3.76%,3.76,t,43
+6,42,1730,Homa Bay,County Size,4,37,37,f,43
+6,42,1731,Isiolo,County Size,1,"31,019",31019,f,11
+6,42,1731,Isiolo,County Size,2,34,34,f,11
+6,42,1731,Isiolo,County Size,3,1.22%,1.22,t,11
+6,42,1731,Isiolo,County Size,4,44,44,f,11
+6,42,1732,Kajiado,County Size,1,"36,590",36590,f,34
+6,42,1732,Kajiado,County Size,2,32,32,f,34
+6,42,1732,Kajiado,County Size,3,1.67%,1.67,t,34
+6,42,1732,Kajiado,County Size,4,43,43,f,34
+6,42,1733,Kakamega,County Size,1,"60,494",60494,f,37
+6,42,1733,Kakamega,County Size,2,21,21,f,37
+6,42,1733,Kakamega,County Size,3,20.05%,20.05,t,37
+6,42,1733,Kakamega,County Size,4,13,13,f,37
+6,42,1734,Kericho,County Size,1,"69,769",69769,f,35
+6,42,1734,Kericho,County Size,2,18,18,f,35
+6,42,1734,Kericho,County Size,3,28.64%,28.64,t,35
+6,42,1734,Kericho,County Size,4,6,6,f,35
+6,42,1735,Kiambu,County Size,1,"43,675",43675,f,22
+6,42,1735,Kiambu,County Size,2,30,30,f,22
+6,42,1735,Kiambu,County Size,3,17.20%,17.20,t,22
+6,42,1735,Kiambu,County Size,4,16,16,f,22
+6,42,1736,Kilifi,County Size,1,"75,497",75497,f,3
+6,42,1736,Kilifi,County Size,2,16,16,f,3
+6,42,1736,Kilifi,County Size,3,6.01%,6.01,t,3
+6,42,1736,Kilifi,County Size,4,34,34,f,3
+6,42,1737,Kirinyaga,County Size,1,"41,399",41399,f,20
+6,42,1737,Kirinyaga,County Size,2,31,31,f,20
+6,42,1737,Kirinyaga,County Size,3,28.00%,28.00,t,20
+6,42,1737,Kirinyaga,County Size,4,8,8,f,20
+6,42,1738,Kisii,County Size,1,"30,258",30258,f,45
+6,42,1738,Kisii,County Size,2,35,35,f,45
+6,42,1738,Kisii,County Size,3,22.87%,22.87,t,45
+6,42,1738,Kisii,County Size,4,12,12,f,45
+6,42,1739,Kisumu,County Size,1,"7,595",7595,f,42
+6,42,1739,Kisumu,County Size,2,44,44,f,42
+6,42,1739,Kisumu,County Size,3,3.64%,3.64,t,42
+6,42,1739,Kisumu,County Size,4,38,38,f,42
+6,42,1740,Kitui,County Size,1,"108,085",108085,f,15
+6,42,1740,Kitui,County Size,2,8,8,f,15
+6,42,1740,Kitui,County Size,3,3.55%,3.55,t,15
+6,42,1740,Kitui,County Size,4,39,39,f,15
+6,42,1741,Kwale,County Size,1,"63,018",63018,f,2
+6,42,1741,Kwale,County Size,2,19,19,f,2
+6,42,1741,Kwale,County Size,3,7.64%,7.64,t,2
+6,42,1741,Kwale,County Size,4,29,29,f,2
+6,42,1742,Laikipia,County Size,1,"59,491",59491,f,31
+6,42,1742,Laikipia,County Size,2,22,22,f,31
+6,42,1742,Laikipia,County Size,3,6.26%,6.26,t,31
+6,42,1742,Laikipia,County Size,4,32,32,f,31
+6,42,1743,Lamu,County Size,1,"262,405",262405,f,5
+6,42,1743,Lamu,County Size,2,5,5,f,5
+6,42,1743,Lamu,County Size,3,41.76%,41.76,t,5
+6,42,1743,Lamu,County Size,4,2,2,f,5
+6,42,1744,Machakos,County Size,1,"19,026",19026,f,16
+6,42,1744,Machakos,County Size,2,38,38,f,16
+6,42,1744,Machakos,County Size,3,3.15%,3.15,t,16
+6,42,1744,Machakos,County Size,4,40,40,f,16
+6,42,1745,Makueni,County Size,1,"86,102",86102,f,17
+6,42,1745,Makueni,County Size,2,14,14,f,17
+6,42,1745,Makueni,County Size,3,10.53%,10.53,t,17
+6,42,1745,Makueni,County Size,4,25,25,f,17
+6,42,1746,Mandera,County Size,1,"2,654",2654,f,9
+6,42,1746,Mandera,County Size,2,46,46,f,9
+6,42,1746,Mandera,County Size,3,0.10%,0.10,t,9
+6,42,1746,Mandera,County Size,4,47,47,f,9
+6,42,1747,Marsabit,County Size,1,"44,929",44929,f,10
+6,42,1747,Marsabit,County Size,2,28,28,f,10
+6,42,1747,Marsabit,County Size,3,0.63%,0.63,t,10
+6,42,1747,Marsabit,County Size,4,45,45,f,10
+6,42,1748,Meru,County Size,1,"101,520",101520,f,12
+6,42,1748,Meru,County Size,2,9,9,f,12
+6,42,1748,Meru,County Size,3,14.49%,14.49,t,12
+6,42,1748,Meru,County Size,4,21,21,f,12
+6,42,1749,Migori,County Size,1,"24,453",24453,f,44
+6,42,1749,Migori,County Size,2,37,37,f,44
+6,42,1749,Migori,County Size,3,9.36%,9.36,t,44
+6,42,1749,Migori,County Size,4,27,27,f,44
+6,42,1750,Mombasa,County Size,1,"1,972",1972,f,1
+6,42,1750,Mombasa,County Size,2,47,47,f,1
+6,42,1750,Mombasa,County Size,3,8.97%,8.97,t,1
+6,42,1750,Mombasa,County Size,4,28,28,f,1
+6,42,1751,Murang’a,County Size,1,"61,901",61901,f,21
+6,42,1751,Murang’a,County Size,2,20,20,f,21
+6,42,1751,Murang’a,County Size,3,24.54%,24.54,t,21
+6,42,1751,Murang’a,County Size,4,11,11,f,21
+6,42,1752,Nairobi,County Size,1,"7,232",7232,f,47
+6,42,1752,Nairobi,County Size,2,45,45,f,47
+6,42,1752,Nairobi,County Size,3,10.27%,10.27,t,47
+6,42,1752,Nairobi,County Size,4,26,26,f,47
+6,42,1753,Nakuru,County Size,1,"90,960",90960,f,32
+6,42,1753,Nakuru,County Size,2,12,12,f,32
+6,42,1753,Nakuru,County Size,3,12.12%,12.12,t,32
+6,42,1753,Nakuru,County Size,4,23,23,f,32
+6,42,1754,Nandi,County Size,1,"86,825",86825,f,29
+6,42,1754,Nandi,County Size,2,13,13,f,29
+6,42,1754,Nandi,County Size,3,30.47%,30.47,t,29
+6,42,1754,Nandi,County Size,4,4,4,f,29
+6,42,1755,Narok,County Size,1,"271,322",271322,f,33
+6,42,1755,Narok,County Size,2,3,3,f,33
+6,42,1755,Narok,County Size,3,15.13%,15.13,t,33
+6,42,1755,Narok,County Size,4,19,19,f,33
+6,42,1756,Nyamira,County Size,1,"24,571",24571,f,46
+6,42,1756,Nyamira,County Size,2,36,36,f,46
+6,42,1756,Nyamira,County Size,3,27.38%,27.38,t,46
+6,42,1756,Nyamira,County Size,4,9,9,f,46
+6,42,1757,Nyandarua,County Size,1,"93,926",93926,f,18
+6,42,1757,Nyandarua,County Size,2,11,11,f,18
+6,42,1757,Nyandarua,County Size,3,28.59%,28.59,t,18
+6,42,1757,Nyandarua,County Size,4,7,7,f,18
+6,42,1758,Nyeri,County Size,1,"152,155",152155,f,19
+6,42,1758,Nyeri,County Size,2,6,6,f,19
+6,42,1758,Nyeri,County Size,3,45.76%,45.76,t,19
+6,42,1758,Nyeri,County Size,4,1,1,f,19
+6,43,1769,Samburu,County Size,1,"318,983",318983,f,25
+6,43,1769,Samburu,County Size,2,1,1,f,25
+6,43,1769,Samburu,County Size,3,15.13%,15.13,t,25
+6,43,1769,Samburu,County Size,4,20,20,f,25
+6,43,1770,Siaya,County Size,1,"9,800",9800,f,41
+6,43,1770,Siaya,County Size,2,42,42,f,41
+6,43,1770,Siaya,County Size,3,3.87%,3.87,t,41
+6,43,1770,Siaya,County Size,4,36,36,f,41
+6,43,1771,Taita/Taveta,County Size,1,"31,339",31339,f,6
+6,43,1771,Taita/Taveta,County Size,2,33,33,f,6
+6,43,1771,Taita/Taveta,County Size,3,1.83%,1.83,t,6
+6,43,1771,Taita/Taveta,County Size,4,42,42,f,6
+6,43,1772,Tana River,County Size,1,"75,566",75566,f,4
+6,43,1772,Tana River,County Size,2,15,15,f,4
+6,43,1772,Tana River,County Size,3,1.99%,1.99,t,4
+6,43,1772,Tana River,County Size,4,41,41,f,4
+6,43,1773,Tharaka-Nithi,County Size,1,"46,014",46014,f,13
+6,43,1773,Tharaka-Nithi,County Size,2,26,26,f,13
+6,43,1773,Tharaka-Nithi,County Size,3,17.94%,17.94,t,13
+6,43,1773,Tharaka-Nithi,County Size,4,15,15,f,13
+6,43,1774,Trans Nzoia,County Size,1,"46,146",46146,f,26
+6,43,1774,Trans Nzoia,County Size,2,25,25,f,26
+6,43,1774,Trans Nzoia,County Size,3,18.49%,18.49,t,26
+6,43,1774,Trans Nzoia,County Size,4,14,14,f,26
+6,43,1775,Turkana,County Size,1,"269,213",269213,f,23
+6,43,1775,Turkana,County Size,2,4,4,f,23
+6,43,1775,Turkana,County Size,3,3.95%,3.95,t,23
+6,43,1775,Turkana,County Size,4,35,35,f,23
+6,43,1776,Uasin Gishu,County Size,1,"44,390",44390,f,27
+6,43,1776,Uasin Gishu,County Size,2,29,29,f,27
+6,43,1776,Uasin Gishu,County Size,3,13.06%,13.06,t,27
+6,43,1776,Uasin Gishu,County Size,4,22,22,f,27
+6,43,1777,Vihiga,County Size,1,"14,565",14565,f,38
+6,43,1777,Vihiga,County Size,2,39,39,f,38
+6,43,1777,Vihiga,County Size,3,25.84%,25.84,t,38
+6,43,1777,Vihiga,County Size,4,10,10,f,38
+6,43,1778,Wajir,County Size,1,"8,146",8146,f,8
+6,43,1778,Wajir,County Size,2,43,43,f,8
+6,43,1778,Wajir,County Size,3,0.14%,0.14,t,8
+6,43,1778,Wajir,County Size,4,46,46,f,8
+6,43,1779,West Pokot,County Size,1,"56,323",56323,f,24
+6,43,1779,West Pokot,County Size,2,23,23,f,24
+6,43,1779,West Pokot,County Size,3,6.17%,6.17,t,24
+6,43,1779,West Pokot,County Size,4,33,33,f,24
+7,45,1851,Turkana,Hectares        Hectares,1,"245,235",245235,f,23
+7,45,1851,Turkana,Hectares        Hectares,2,"269,213",269213,f,23
+7,45,1851,Turkana,Hectares        Hectares,3,"23,978",23978,f,23
+7,45,1851,Turkana,Hectares        Hectares,4,1,1,f,23
+7,45,1852,Nandi,Hectares        Hectares,1,"69,692",69692,f,29
+7,45,1852,Nandi,Hectares        Hectares,2,"86,825",86825,f,29
+7,45,1852,Nandi,Hectares        Hectares,3,"17,134",17134,f,29
+7,45,1852,Nandi,Hectares        Hectares,4,2,2,f,29
+7,45,1853,Makueni,Hectares        Hectares,1,"71,445",71445,f,17
+7,45,1853,Makueni,Hectares        Hectares,2,"86,102",86102,f,17
+7,45,1853,Makueni,Hectares        Hectares,3,"14,657",14657,f,17
+7,45,1853,Makueni,Hectares        Hectares,4,3,3,f,17
+7,45,1854,Kakamega,Hectares        Hectares,1,"49,310",49310,f,37
+7,45,1854,Kakamega,Hectares        Hectares,2,"60,494",60494,f,37
+7,45,1854,Kakamega,Hectares        Hectares,3,"11,184",11184,f,37
+7,45,1854,Kakamega,Hectares        Hectares,4,4,4,f,37
+7,45,1855,Migori,Hectares        Hectares,1,"16,218",16218,f,44
+7,45,1855,Migori,Hectares        Hectares,2,"24,453",24453,f,44
+7,45,1855,Migori,Hectares        Hectares,3,"8,236",8236,f,44
+7,45,1855,Migori,Hectares        Hectares,4,5,5,f,44
+7,45,1856,Marsabit,Hectares        Hectares,1,"36,818",36818,f,10
+7,45,1856,Marsabit,Hectares        Hectares,2,"44,929",44929,f,10
+7,45,1856,Marsabit,Hectares        Hectares,3,"8,111",8111,f,10
+7,45,1856,Marsabit,Hectares        Hectares,4,6,6,f,10
+7,45,1857,Uasin Gishu,Hectares        Hectares,1,"38,133",38133,f,27
+7,45,1857,Uasin Gishu,Hectares        Hectares,2,"44,390",44390,f,27
+7,45,1857,Uasin Gishu,Hectares        Hectares,3,"6,257",6257,f,27
+7,45,1857,Uasin Gishu,Hectares        Hectares,4,7,7,f,27
+7,45,1858,Nyeri,Hectares        Hectares,1,"146,396",146396,f,19
+7,45,1858,Nyeri,Hectares        Hectares,2,"152,155",152155,f,19
+7,45,1858,Nyeri,Hectares        Hectares,3,"5,759",5759,f,19
+7,45,1858,Nyeri,Hectares        Hectares,4,8,8,f,19
+7,45,1859,Nyandarua,Hectares        Hectares,1,"88,977",88977,f,18
+7,45,1859,Nyandarua,Hectares        Hectares,2,"93,926",93926,f,18
+7,45,1859,Nyandarua,Hectares        Hectares,3,"4,949",4949,f,18
+7,45,1859,Nyandarua,Hectares        Hectares,4,9,9,f,18
+7,45,1860,Tana River,Hectares        Hectares,1,"71,226",71226,f,4
+7,45,1860,Tana River,Hectares        Hectares,2,"75,566",75566,f,4
+7,45,1860,Tana River,Hectares        Hectares,3,"4,340",4340,f,4
+7,45,1860,Tana River,Hectares        Hectares,4,10,10,f,4
+7,45,1867,West Pokot,Hectares        Hectares,1,"56,323",56323,f,24
+7,45,1867,West Pokot,Hectares        Hectares,2,"56,323",56323,f,24
+7,45,1867,West Pokot,Hectares        Hectares,3,-,0,f,24
+7,45,1867,West Pokot,Hectares        Hectares,4,40,40,f,24
+7,45,1868,Murang'a,Hectares        Hectares,1,"62,021",62021,f,21
+7,45,1868,Murang'a,Hectares        Hectares,2,"61,901",61901,f,21
+7,45,1868,Murang'a,Hectares        Hectares,3,(120),-120,f,21
+7,45,1868,Murang'a,Hectares        Hectares,4,41,41,f,21
+7,45,1869,Elgeyo/Marakwet,Hectares        Hectares,1,"95,990",95990,f,28
+7,45,1869,Elgeyo/Marakwet,Hectares        Hectares,2,"95,101",95101,f,28
+7,45,1869,Elgeyo/Marakwet,Hectares        Hectares,3,(889),-889,f,28
+7,45,1869,Elgeyo/Marakwet,Hectares        Hectares,4,42,42,f,28
+7,45,1870,Wajir,Hectares        Hectares,1,"9,205",9205,f,8
+7,45,1870,Wajir,Hectares        Hectares,2,"8,146",8146,f,8
+7,45,1870,Wajir,Hectares        Hectares,3,"(1,059)",-1059,f,8
+7,45,1870,Wajir,Hectares        Hectares,4,43,43,f,8
+7,45,1871,Lamu,Hectares        Hectares,1,"263,864",263864,f,5
+7,45,1871,Lamu,Hectares        Hectares,2,"262,405",262405,f,5
+7,45,1871,Lamu,Hectares        Hectares,3,"(1,458)",-1458,f,5
+7,45,1871,Lamu,Hectares        Hectares,4,44,44,f,5
+7,45,1872,Mandera,Hectares        Hectares,1,"4,602",4602,f,9
+7,45,1872,Mandera,Hectares        Hectares,2,"2,654",2654,f,9
+7,45,1872,Mandera,Hectares        Hectares,3,"(1,948)",-1948,f,9
+7,45,1872,Mandera,Hectares        Hectares,4,45,45,f,9
+7,45,1873,Kiambu,Hectares        Hectares,1,"45,804",45804,f,22
+7,45,1873,Kiambu,Hectares        Hectares,2,"43,675",43675,f,22
+7,45,1873,Kiambu,Hectares        Hectares,3,"(2,128)",-2128,f,22
+7,45,1873,Kiambu,Hectares        Hectares,4,46,46,f,22
+7,45,1874,Narok,Hectares        Hectares,1,"285,122",285122,f,33
+7,45,1874,Narok,Hectares        Hectares,2,"271,322",271322,f,33
+7,45,1874,Narok,Hectares        Hectares,3,"(13,800)",-13800,f,33
+7,45,1874,Narok,Hectares        Hectares,4,47,47,f,33
+8,47,1910,Land Category,,1,2019,2019,f,
+8,47,1910,Land Category,,2,2020,2020,f,
+8,47,1910,Land Category,,3,2021,2021,f,
+8,47,1910,Land Category,,4,2022,2022,f,
+8,47,1910,Land Category,,5,2023,2023,f,
+8,47,1910,Land Category,,6,2024,2024,f,
+8,47,1912,Opening Stock (ha),,1,"3,495,823",3495823,f,
+8,47,1912,Opening Stock (ha),,2,"3,516,855",3516855,f,
+8,47,1912,Opening Stock (ha),,3,"3,550,328",3550328,f,
+8,47,1912,Opening Stock (ha),,4,"3,579,664",3579664,f,
+8,47,1912,Opening Stock (ha),,5,"3,591,486",3591486,f,
+8,47,1914,Additions - Afforestation [ha],,1,"56,035",56035,f,
+8,47,1914,Additions - Afforestation [ha],,2,"56,087",56087,f,
+8,47,1914,Additions - Afforestation [ha],,3,"92,426",92426,f,
+8,47,1914,Additions - Afforestation [ha],,4,"98,275",98275,f,
+8,47,1914,Additions - Afforestation [ha],,5,"39,604",39604,f,
+8,47,1916,Reductions - Deforestation,,1,"27,696",27696,f,
+8,47,1916,Reductions - Deforestation,,2,"35,054",35054,f,
+8,47,1916,Reductions - Deforestation,,3,"58,953",58953,f,
+8,47,1916,Reductions - Deforestation,,4,"68,939",68939,f,
+8,47,1916,Reductions - Deforestation,,5,"27,782",27782,f,
+8,47,1918,Closing Stock (ha),[ha],1,"3,495,823",3495823,f,
+8,47,1918,Closing Stock (ha),[ha],2,"3,516,855",3516855,f,
+8,47,1918,Closing Stock (ha),[ha],3,"3,550,328",3550328,f,
+8,47,1918,Closing Stock (ha),[ha],4,"3,579,664",3579664,f,
+8,47,1918,Closing Stock (ha),[ha],5,"3,591,486",3591486,f,
+9,48,1993,Baringo,,1,"117,029",117029,f,30
+9,48,1993,Baringo,,2,"5,588",5588,f,30
+9,48,1993,Baringo,,3,"3,697",3697,f,30
+9,48,1993,Baringo,,4,"118,921",118921,f,30
+9,48,1994,Bomet,,1,"72,541",72541,f,36
+9,48,1994,Bomet,,2,"7,736",7736,f,36
+9,48,1994,Bomet,,3,"6,533",6533,f,36
+9,48,1994,Bomet,,4,"73,744",73744,f,36
+9,48,1995,Bungoma,,1,"45,804",45804,f,39
+9,48,1995,Bungoma,,2,"6,952",6952,f,39
+9,48,1995,Bungoma,,3,"4,745",4745,f,39
+9,48,1995,Bungoma,,4,"48,011",48011,f,39
+9,48,1996,Busia,,1,"9,862",9862,f,40
+9,48,1996,Busia,,2,"3,486",3486,f,40
+9,48,1996,Busia,,3,"2,058",2058,f,40
+9,48,1996,Busia,,4,"11,291",11291,f,40
+9,48,1997,Elgeyo-Marakwet,,1,"95,990",95990,f,28
+9,48,1997,Elgeyo-Marakwet,,2,"4,775",4775,f,28
+9,48,1997,Elgeyo-Marakwet,,3,"5,664",5664,f,28
+9,48,1997,Elgeyo-Marakwet,,4,"95,101",95101,f,28
+9,48,1998,Embu,,1,"44,050",44050,f,14
+9,48,1998,Embu,,2,"4,045",4045,f,14
+9,48,1998,Embu,,3,"2,538",2538,f,14
+9,48,1998,Embu,,4,"45,558",45558,f,14
+9,48,1999,Garissa,,1,"306,380",306380,f,7
+9,48,1999,Garissa,,2,"4,345",4345,f,7
+9,48,1999,Garissa,,3,"3,057",3057,f,7
+9,48,1999,Garissa,,4,"307,668",307668,f,7
+9,48,2000,Homa Bay,,1,"8,547",8547,f,43
+9,48,2000,Homa Bay,,2,"4,315",4315,f,43
+9,48,2000,Homa Bay,,3,999,999,f,43
+9,48,2000,Homa Bay,,4,"11,863",11863,f,43
+9,48,2001,Isiolo,,1,"27,833",27833,f,11
+9,48,2001,Isiolo,,2,"3,186",3186,f,11
+9,48,2001,Isiolo,,3,-,0,f,11
+9,48,2001,Isiolo,,4,"31,019",31019,f,11
+9,48,2002,Kajiado,,1,"36,161",36161,f,34
+9,48,2002,Kajiado,,2,429,429,f,34
+9,48,2002,Kajiado,,3,-,0,f,34
+9,48,2002,Kajiado,,4,"36,590",36590,f,34
+9,48,2003,Kakamega,,1,"49,310",49310,f,37
+9,48,2003,Kakamega,,2,"16,258",16258,f,37
+9,48,2003,Kakamega,,3,"5,074",5074,f,37
+9,48,2003,Kakamega,,4,"60,494",60494,f,37
+9,48,2004,Kericho,,1,"68,596",68596,f,35
+9,48,2004,Kericho,,2,"9,450",9450,f,35
+9,48,2004,Kericho,,3,"8,276",8276,f,35
+9,48,2004,Kericho,,4,"69,769",69769,f,35
+9,48,2005,Kiambu,,1,"45,804",45804,f,22
+9,48,2005,Kiambu,,2,929,929,f,22
+9,48,2005,Kiambu,,3,"3,057",3057,f,22
+9,48,2005,Kiambu,,4,"43,675",43675,f,22
+9,48,2006,Kilifi,,1,"74,732",74732,f,3
+9,48,2006,Kilifi,,2,"3,057",3057,f,3
+9,48,2006,Kilifi,,3,"2,292",2292,f,3
+9,48,2006,Kilifi,,4,"75,497",75497,f,3
+9,48,2007,Kirinyaga,,1,"40,544",40544,f,20
+9,48,2007,Kirinyaga,,2,"1,499",1499,f,20
+9,48,2007,Kirinyaga,,3,644,644,f,20
+9,48,2007,Kirinyaga,,4,"41,399",41399,f,20
+9,48,2008,Kisii,,1,"28,052",28052,f,45
+9,48,2008,Kisii,,2,"6,861",6861,f,45
+9,48,2008,Kisii,,3,"4,655",4655,f,45
+9,48,2008,Kisii,,4,"30,258",30258,f,45
+9,48,2009,Kisumu,,1,"4,164",4164,f,42
+9,48,2009,Kisumu,,2,"6,348",6348,f,42
+9,48,2009,Kisumu,,3,"2,917",2917,f,42
+9,48,2009,Kisumu,,4,"7,595",7595,f,42
+9,48,2010,Kitui,,1,"107,825",107825,f,15
+9,48,2010,Kitui,,2,"3,856",3856,f,15
+9,48,2010,Kitui,,3,"3,596",3596,f,15
+9,48,2010,Kitui,,4,"108,085",108085,f,15
+9,48,2011,Kwale,,1,"62,679",62679,f,2
+9,48,2011,Kwale,,2,"1,269",1269,f,2
+9,48,2011,Kwale,,3,929,929,f,2
+9,48,2011,Kwale,,4,"63,018",63018,f,2
+9,48,2012,Laikipia,,1,"59,391",59391,f,31
+9,48,2012,Laikipia,,2,"3,586",3586,f,31
+9,48,2012,Laikipia,,3,"3,486",3486,f,31
+9,48,2012,Laikipia,,4,"59,491",59491,f,31
+9,48,2013,Lamu,,1,"263,864",263864,f,5
+9,48,2013,Lamu,,2,"1,079",1079,f,5
+9,48,2013,Lamu,,3,"2,537",2537,f,5
+9,48,2013,Lamu,,4,"262,405",262405,f,5
+9,48,2014,Machakos,,1,"15,560",15560,f,16
+9,48,2014,Machakos,,2,"5,464",5464,f,16
+9,48,2014,Machakos,,3,"1,998",1998,f,16
+9,48,2014,Machakos,,4,"19,026",19026,f,16
+9,48,2015,Makueni,,1,"71,445",71445,f,17
+9,48,2015,Makueni,,2,"26,434",26434,f,17
+9,48,2015,Makueni,,3,"11,777",11777,f,17
+9,48,2015,Makueni,,4,"86,102",86102,f,17
+9,48,2016,Mandera,,1,"4,602",4602,f,9
+9,48,2016,Mandera,,2,539,539,f,9
+9,48,2016,Mandera,,3,"2,487",2487,f,9
+9,48,2016,Mandera,,4,"2,654",2654,f,9
+9,48,2017,Marsabit,,1,"36,818",36818,f,10
+9,48,2017,Marsabit,,2,"9,650",9650,f,10
+9,48,2017,Marsabit,,3,"1,538",1538,f,10
+9,48,2017,Marsabit,,4,"44,929",44929,f,10
+9,48,2018,Meru,,1,"97,524",97524,f,12
+9,48,2018,Meru,,2,"5,354",5354,f,12
+9,48,2018,Meru,,3,"1,358",1358,f,12
+9,48,2018,Meru,,4,"101,520",101520,f,12
+9,48,2019,Migori,,1,"16,218",16218,f,44
+9,48,2019,Migori,,2,"9,774",9774,f,44
+9,48,2019,Migori,,3,"1,538",1538,f,44
+9,48,2019,Migori,,4,"24,453",24453,f,44
+9,48,2020,Mombasa,,1,"1,972",1972,f,1
+9,48,2020,Mombasa,,2,-,0,f,1
+9,48,2020,Mombasa,,3,-,0,f,1
+9,48,2020,Mombasa,,4,"1,972",1972,f,1
+9,49,2032,Murang’a,,1,"62,021",62021,f,21
+9,49,2032,Murang’a,,2,"11,009",11009,f,21
+9,49,2032,Murang’a,,3,"11,129",11129,f,21
+9,49,2032,Murang’a,,4,"61,901",61901,f,21
+9,49,2033,Nairobi,,1,"7,232",7232,f,47
+9,49,2033,Nairobi,,2,-,0,f,47
+9,49,2033,Nairobi,,3,-,0,f,47
+9,49,2033,Nairobi,,4,"7,232",7232,f,47
+9,49,2034,Nakuru,,1,"90,950",90950,f,32
+9,49,2034,Nakuru,,2,"6,828",6828,f,32
+9,49,2034,Nakuru,,3,"6,818",6818,f,32
+9,49,2034,Nakuru,,4,"90,960",90960,f,32
+9,49,2035,Nandi,,1,"69,692",69692,f,29
+9,49,2035,Nandi,,2,"33,496",33496,f,29
+9,49,2035,Nandi,,3,"16,362",16362,f,29
+9,49,2035,Nandi,,4,"86,825",86825,f,29
+9,49,2036,Narok,,1,"285,122",285122,f,33
+9,49,2036,Narok,,2,"14,440",14440,f,33
+9,49,2036,Narok,,3,"28,240",28240,f,33
+9,49,2036,Narok,,4,"271,322",271322,f,33
+9,49,2037,Nyamira,,1,"24,107",24107,f,46
+9,49,2037,Nyamira,,2,"8,026",8026,f,46
+9,49,2037,Nyamira,,3,"7,563",7563,f,46
+9,49,2037,Nyamira,,4,"24,571",24571,f,46
+9,49,2038,Nyandarua,,1,"88,977",88977,f,18
+9,49,2038,Nyandarua,,2,"12,401",12401,f,18
+9,49,2038,Nyandarua,,3,"7,452",7452,f,18
+9,49,2038,Nyandarua,,4,"93,926",93926,f,18
+9,49,2039,Nyeri,,1,"146,396",146396,f,19
+9,49,2039,Nyeri,,2,"8,137",8137,f,19
+9,49,2039,Nyeri,,3,"2,377",2377,f,19
+9,49,2039,Nyeri,,4,"152,155",152155,f,19
+9,49,2040,Samburu,,1,"318,653",318653,f,25
+9,49,2040,Samburu,,2,"6,973",6973,f,25
+9,49,2040,Samburu,,3,"6,643",6643,f,25
+9,49,2040,Samburu,,4,"318,983",318983,f,25
+9,49,2041,Siaya,,1,"7,232",7232,f,41
+9,49,2041,Siaya,,2,"2,567",2567,f,41
+9,49,2041,Siaya,,3,-,0,f,41
+9,49,2041,Siaya,,4,"9,800",9800,f,41
+9,49,2042,Taita Taveta,,1,"31,339",31339,f,6
+9,49,2042,Taita Taveta,,2,-,0,f,6
+9,49,2042,Taita Taveta,,3,-,0,f,6
+9,49,2042,Taita Taveta,,4,"31,339",31339,f,6
+9,49,2043,Tana River,,1,"71,226",71226,f,4
+9,49,2043,Tana River,,2,"14,215",14215,f,4
+9,49,2043,Tana River,,3,"9,875",9875,f,4
+9,49,2043,Tana River,,4,"75,566",75566,f,4
+9,49,2044,Tharaka-Nithi,,1,"45,584",45584,f,13
+9,49,2044,Tharaka-Nithi,,2,429,429,f,13
+9,49,2044,Tharaka-Nithi,,3,-,0,f,13
+9,49,2044,Tharaka-Nithi,,4,"46,014",46014,f,13
+9,49,2045,Trans Nzoia,,1,"42,735",42735,f,26
+9,49,2045,Trans Nzoia,,2,"9,599",9599,f,26
+9,49,2045,Trans Nzoia,,3,"6,188",6188,f,26
+9,49,2045,Trans Nzoia,,4,"46,146",46146,f,26
+9,49,2046,Turkana,,1,"245,235",245235,f,23
+9,49,2046,Turkana,,2,"45,280",45280,f,23
+9,49,2046,Turkana,,3,"21,302",21302,f,23
+9,49,2046,Turkana,,4,"269,213",269213,f,23
+9,49,2047,Uasin Gishu,,1,"38,133",38133,f,27
+9,49,2047,Uasin Gishu,,2,"9,255",9255,f,27
+9,49,2047,Uasin Gishu,,3,"2,998",2998,f,27
+9,49,2047,Uasin Gishu,,4,"44,390",44390,f,27
+9,49,2048,Vihiga,,1,"14,026",14026,f,38
+9,49,2048,Vihiga,,2,539,539,f,38
+9,49,2048,Vihiga,,3,-,0,f,38
+9,49,2048,Vihiga,,4,"14,565",14565,f,38
+9,49,2049,Wajir,,1,"9,205",9205,f,8
+9,49,2049,Wajir,,2,999,999,f,8
+9,49,2049,Wajir,,3,"2,058",2058,f,8
+9,49,2049,Wajir,,4,"8,146",8146,f,8
+9,49,2050,West Pokot,,1,"56,323",56323,f,24
+9,49,2050,West Pokot,,2,"1,968",1968,f,24
+9,49,2050,West Pokot,,3,"1,968",1968,f,24
+9,49,2050,West Pokot,,4,"56,323",56323,f,24
+9,49,2051,Total [ha],,1,"3,467,483",3467483,f,
+9,49,2051,Total [ha],,2,"342,427",342427,f,
+9,49,2051,Total [ha],,3,"218,424",218424,f,
+9,49,2051,Total [ha],,4,"3,591,486",3591486,f,

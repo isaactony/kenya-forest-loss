@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: knbs_forest_tables
+        description: Every row of tables 4 to 9 of KNBS's Kenya Natural Capital Accounts for Forests (2024), as printed, with page and line.
+      - name: hansen_county_tree_cover
+        description: Hectares of Hansen GFC v1.12 pixels per county, canopy density class in 2000 and year of tree cover loss.
+      - name: admin_boundaries
+        description: OCHA admin 1 boundaries as WKT.
+      - name: knbs_population
+        description: 2019 census population by county from OCHA COD-PS.
+      - name: gfw_country_loss
+        description: Global Forest Watch country statistics for Kenya (2024 edition), tree cover extent and annual loss by canopy threshold.
+      - name: gfw_county_loss
+        description: The same for each county, on GADM 4.1 boundaries.

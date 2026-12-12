@@ -1,0 +1,203 @@
+# The Metabase layer as code. Deployed by `python -I metabase/deploy.py --prune` after `metabase/connect.py`.
+#
+# Shorthand the deployer expands:
+#   "@column"          → a field ref on the question's model, typed from that model's columns
+#   "metric:Name"      → one of the metrics below
+#   source: model:Name → built on that model in Metabase's visual editor
+# Questions with `sql:` are native SQL against the marts schema.
+
+collection: Kenya forest loss
+
+models:
+  - name: Counties
+    description: KNBS forest accounts for 2019-2024 next to satellite tree cover loss for 2020-2024 (Hansen GFC via Global Forest Watch) for each county.
+    sql: |
+      select county_code, county_name, knbs_area_2019_ha, knbs_area_2024_ha, knbs_net_change_ha, knbs_afforestation_ha,
+             knbs_deforestation_ha, knbs_cover_share_2024, tree_cover_2000_ha_15, loss_2020_2024_ha_15, loss_2020_2024_ha_30,
+             loss_2001_2024_ha_15, knbs_to_satellite_loss_ratio, agreement
+      from marts.mart_county_forest
+    columns:
+      county_code:                  {type: Integer, name: County code}
+      county_name:                  {type: Text, name: County, semantic: Category}
+      knbs_area_2019_ha:            {type: Decimal, name: KNBS forest 2019 ha, settings: {decimals: 0}}
+      knbs_area_2024_ha:            {type: Decimal, name: KNBS forest 2024 ha, settings: {decimals: 0}}
+      knbs_net_change_ha:           {type: Decimal, name: KNBS net change ha, settings: {decimals: 0}}
+      knbs_afforestation_ha:        {type: Decimal, name: KNBS afforestation ha, settings: {decimals: 0}}
+      knbs_deforestation_ha:        {type: Decimal, name: KNBS deforestation ha, settings: {decimals: 0}}
+      knbs_cover_share_2024:        {type: Decimal, name: KNBS forest share 2024, settings: {number_style: percent, decimals: 1}}
+      tree_cover_2000_ha_15:        {type: Decimal, name: Tree cover 2000 ha (15%), settings: {decimals: 0}}
+      loss_2020_2024_ha_15:         {type: Decimal, name: Satellite loss 2020-24 ha (15%), settings: {decimals: 0}}
+      loss_2020_2024_ha_30:         {type: Decimal, name: Satellite loss 2020-24 ha (30%), settings: {decimals: 0}}
+      loss_2001_2024_ha_15:         {type: Decimal, name: Satellite loss 2001-24 ha (15%), settings: {decimals: 0}}
+      knbs_to_satellite_loss_ratio: {type: Decimal, name: KNBS to satellite, settings: {decimals: 1}}
+      agreement:                    {type: Text, name: Agreement, semantic: Category}
+
+  - name: Yearly loss
+    description: Satellite tree cover loss for each county and year, 2001-2024, at 15% and 30% canopy in 2000.
+    sql: |
+      select county_name, canopy_threshold_pct::text || '%' as canopy, year::text as year, loss_ha, loss_share_of_2000_cover
+      from marts.mart_loss_yearly
+    columns:
+      county_name:              {type: Text, name: County, semantic: Category}
+      canopy:                   {type: Text, name: Canopy, semantic: Category}
+      year:                     {type: Text, name: Year}
+      loss_ha:                  {type: Decimal, name: Loss ha, settings: {decimals: 0}}
+      loss_share_of_2000_cover: {type: Decimal, name: Share of 2000 cover, settings: {number_style: percent, decimals: 2}}
+
+metrics:
+  - name: Satellite loss
+    model: Yearly loss
+    description: Hectares of tree cover loss detected by Landsat (Hansen GFC 2024 v1.12).
+    aggregation: [sum, "@loss_ha"]
+
+dashboards:
+
+  # -------------------------------------------------------------------------------------------
+  - name: Forest accounts and satellites
+    description: What the KNBS forest accounts report for 2019 to 2024 and what the satellite record shows over the same years.
+    cards:
+      - name: KNBS net gain 2019-2024, ha
+        display: scalar
+        layout: [0, 0, 6, 3]
+        sql: |
+          select max(knbs_forest_area_ha) filter (where year = 2024) - max(knbs_forest_area_ha) filter (where year = 2019) as "ha"
+          from marts.mart_national_yearly
+      - name: KNBS deforestation, ha
+        display: scalar
+        layout: [6, 0, 6, 3]
+        sql: select sum(knbs_deforestation_ha) as "ha" from marts.mart_national_yearly
+      - name: Satellite loss 2020-2024, ha
+        display: scalar
+        layout: [12, 0, 6, 3]
+        sql: select round(sum(loss_2020_2024_ha_15)) as "ha" from marts.mart_county_forest
+      - name: KNBS checks passed
+        display: scalar
+        layout: [18, 0, 6, 3]
+        sql: select count(*) filter (where passed) || ' of ' || count(*) as "Checks" from marts.mart_knbs_checks
+      - name: Deforestation and satellite loss by year
+        display: line
+        layout: [0, 3, 14, 9]
+        sql: |
+          select year::text as "Year", knbs_deforestation_ha as "KNBS deforestation",
+                 round(satellite_loss_ha_15) as "Satellite loss, 15% canopy", round(satellite_loss_ha_30) as "Satellite loss, 30% canopy"
+          from marts.mart_national_yearly where year >= 2015 order by year
+        viz:
+          graph.dimensions: ["Year"]
+          graph.metrics: ["KNBS deforestation", "Satellite loss, 15% canopy", "Satellite loss, 30% canopy"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "Hectares"
+          series_settings:
+            KNBS deforestation: {color: "#f47230"}
+            Satellite loss, 15% canopy: {color: "#2370cd"}
+            Satellite loss, 30% canopy: {color: "#84b9f3"}
+      - name: KNBS flows by year
+        display: bar
+        layout: [14, 3, 10, 9]
+        sql: |
+          select year::text as "Year", knbs_afforestation_ha as "Afforestation", -knbs_deforestation_ha as "Deforestation"
+          from marts.mart_national_yearly where knbs_deforestation_ha is not null order by year
+        viz:
+          graph.dimensions: ["Year"]
+          graph.metrics: ["Afforestation", "Deforestation"]
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "Hectares"
+          series_settings:
+            Afforestation: {color: "#2370cd"}
+            Deforestation: {color: "#f47230"}
+      - name: KNBS deforestation against satellite loss by county
+        display: scatter
+        layout: [0, 12, 12, 11]
+        sql: |
+          select round(loss_2020_2024_ha_15) as "Satellite loss 2020-24, ha", knbs_deforestation_ha as "KNBS deforestation 2019-24, ha",
+                 county_name as "County"
+          from marts.mart_county_forest
+        viz:
+          graph.dimensions: ["Satellite loss 2020-24, ha"]
+          graph.metrics: ["KNBS deforestation 2019-24, ha"]
+          graph.x_axis.title_text: "Satellite loss 2020-24, ha (15% canopy)"
+          graph.y_axis.title_text: "KNBS deforestation, ha"
+      - name: How the two sources compare by county
+        display: row
+        layout: [12, 12, 12, 11]
+        sql: |
+          select agreement as "Agreement", count(*) as "Counties" from marts.mart_county_forest group by 1 order by 2 desc
+        viz: {graph.dimensions: ["Agreement"], graph.metrics: ["Counties"], graph.x_axis.title_text: "", graph.y_axis.title_text: "", graph.show_values: true}
+
+  # -------------------------------------------------------------------------------------------
+  - name: County forest
+    description: Forest area, KNBS flows and satellite loss for each of the 47 counties.
+    parameters:
+      - {name: County, slug: county, type: string/=, field: county_name, model: Counties}
+    cards:
+      - name: Counties
+        source: model:Counties
+        display: table
+        layout: [0, 0, 24, 11]
+        query:
+          fields: ["@county_name", "@knbs_area_2024_ha", "@knbs_net_change_ha", "@knbs_afforestation_ha", "@knbs_deforestation_ha",
+                   "@loss_2020_2024_ha_15", "@knbs_to_satellite_loss_ratio", "@agreement"]
+          order-by: [["desc", "@knbs_area_2024_ha"]]
+        viz:
+          table.column_formatting:
+            - {columns: ["knbs_net_change_ha"], type: range, colors: ["#B4462F", "#F7F9FC", "#2F6FAD"], min_type: custom, min_value: -15000,
+               max_type: custom, max_value: 15000, highlight_row: false}
+      - name: KNBS net change 2019-2024, ha
+        display: row
+        layout: [0, 11, 8, 30]
+        sql: select county_name as "County", knbs_net_change_ha as "ha" from marts.mart_county_forest order by 2 desc
+        viz: {graph.dimensions: ["County"], graph.metrics: ["ha"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              graph.max_categories_enabled: true, graph.max_categories: 60, series_settings: {ha: {color: "#2370cd"}}}
+      - name: Satellite loss 2020-2024 at 15% canopy, ha
+        display: row
+        layout: [8, 11, 8, 30]
+        sql: select county_name as "County", round(loss_2020_2024_ha_15) as "ha" from marts.mart_county_forest order by 2 desc
+        viz: {graph.dimensions: ["County"], graph.metrics: ["ha"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              graph.max_categories_enabled: true, graph.max_categories: 60, series_settings: {ha: {color: "#f47230"}}}
+      - name: Satellite loss by year
+        source: model:Yearly loss
+        display: bar
+        layout: [16, 11, 8, 11]
+        query: {aggregation: ["metric:Satellite loss"], breakout: ["@year"], filter: ["=", "@canopy", "15%"]}
+        viz: {graph.x_axis.title_text: "", graph.y_axis.title_text: "", graph.x_axis.axis_enabled: compact}
+      - name: Loss as a share of 2000 tree cover, 2020-2024
+        display: table
+        layout: [16, 22, 8, 19]
+        sql: |
+          select county_name as "County", round(100 * satellite_loss_share_2020_2024, 1) as "% lost"
+          from marts.mart_county_forest where tree_cover_2000_ha_15 >= 5000 order by 2 desc
+        heatmap_columns: ["% lost"]
+
+  # -------------------------------------------------------------------------------------------
+  - name: Checking the KNBS tables
+    description: Arithmetic checks across tables 4 to 9 of the KNBS forest accounts, and figures that repeat between counties.
+    cards:
+      - name: Checks by table
+        display: table
+        layout: [0, 0, 8, 8]
+        sql: |
+          select 'Table ' || table_no as "Table", count(*) as "Checks", count(*) filter (where passed) as "Passed",
+                 count(*) filter (where not passed) as "Failed"
+          from marts.mart_knbs_checks group by table_no order by table_no
+      - name: Checks that failed
+        display: table
+        layout: [0, 8, 24, 8]
+        sql: |
+          select regexp_replace(check_name, ' \(within 5%\)', '') as "Check", subject as "Where", round(expected, 4) as "Worked out", round(printed, 4) as "Printed",
+                 page as "Page", explanation as "Why"
+          from marts.mart_knbs_checks where not passed order by table_no, abs(difference) desc
+      - name: Figures printed for more than one county
+        display: table
+        layout: [8, 0, 16, 8]
+        sql: |
+          select hectares as "Hectares", times_printed as "Times", printed_for as "Printed for", first_page as "Page"
+          from marts.mart_knbs_repeated_values order by times_printed desc, hectares
+      - name: My raster sums against Global Forest Watch
+        display: table
+        layout: [0, 16, 24, 7]
+        sql: |
+          select canopy_threshold_pct || '%' as "Canopy over",
+                 round(sum(my_extent_2000_ha)) as "Tree cover 2000, mine", round(sum(gfw_extent_2000_ha)) as "Tree cover 2000, GFW",
+                 round(sum(my_loss_2001_2024_ha)) as "Loss 2001-24, mine", round(sum(gfw_loss_2001_2024_ha)) as "Loss 2001-24, GFW",
+                 round(100 * (sum(my_loss_2001_2024_ha) / sum(gfw_loss_2001_2024_ha) - 1), 2) as "Loss difference %"
+          from marts.mart_hansen_vs_gfw where canopy_threshold_pct > 0 group by canopy_threshold_pct order by canopy_threshold_pct
